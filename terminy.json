@@ -1,6 +1,10 @@
 [
-{ "data": "20.11", "typ": "info", "opis": "DIP: na dziś należy poznać teorie wyliczania miar ruchomości & teorie korzystania z goniometru w tym punkty gdzie przykładać (więcej info na teams)" },
-{ "data": "21.11", "typ": "info", "opis": "Pracownia masażu: twarz" },
-{ "data": "21.11", "typ": "zaliczenie", "opis": "Teoria masażu: wypisać techniki: rozluźniające / pobudzające / odżywiające" },
-{ "data": "22.11", "typ": "zaliczenie", "opis": "Pracownia fizjiterapii: wejściówka - pytania na fb" }
+  { "data": "18.12.2026", "typ": "zaliczenie", "opis": "ZP: Egzamin" },
+  { "data": "12.12.2026", "typ": "zaliczenie", "opis": "DIP: Do dziś dosłać/dostarczyć fizcyzną/zdjęcie/elektroniczną kartę pacjenta (może być na Teams na w ramach specjalnego folderu 'zaliczenie DIP' - Pamiętak aby plik nawać swoim imieniem i nazwiskiem" },
+  { "data": "12.12.2026", "typ": "zaliczenie", "opis": "PM: Egzamin - KD & KG" },
+  { "data": "8.01.2027", "typ": "zaliczenie", "opis": "DIP: Egzamin - goniometr (8/9 stycznia - do ustalenia)" },
+   { "data": "9.01.2027", "typ": "zaliczenie", "opis": "TM: Egzamin - teoria - Masaż sportowy & izometryczny" },
+  { "data": "10.01.2027", "typ": "zaliczenie", "opis": "Antatomia: Egzamin" },
+   { "data": "17.01.2027", "typ": "zaliczenie", "opis": "TM: Prezentacja z wybranego masażu sportowego przed grupą" },
+  { "data": "17.01.2027", "typ": "zaliczenie", "opis": "Fizjoterapia: Egzamin" }
 ]
