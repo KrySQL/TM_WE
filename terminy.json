@@ -1,10 +1,13 @@
 [
-  { "data": "18.12.2026", "typ": "zaliczenie", "opis": "ZP: Egzamin" },
-  { "data": "12.12.2026", "typ": "zaliczenie", "opis": "DIP: Do dziś dosłać/dostarczyć fizcyzną/zdjęcie/elektroniczną kartę pacjenta (może być na Teams na w ramach specjalnego folderu 'zaliczenie DIP' - Pamiętak aby plik nawać swoim imieniem i nazwiskiem" },
-  { "data": "12.12.2026", "typ": "zaliczenie", "opis": "PM: Egzamin - KD & KG" },
-  { "data": "8.01.2027", "typ": "zaliczenie", "opis": "DIP: Egzamin - goniometr (8/9 stycznia - do ustalenia)" },
-   { "data": "9.01.2027", "typ": "zaliczenie", "opis": "TM: Egzamin - teoria - Masaż sportowy & izometryczny" },
-  { "data": "10.01.2027", "typ": "zaliczenie", "opis": "Antatomia: Egzamin" },
+   { "data": "5.12.2026",  "typ": "zaliczenie", "opis": "Fizjoterapia: wejściówka - ćwiczenia oddechowe,izometryczne,bierne,wspomagane" },
+   { "data": "12.12.2026", "typ": "zaliczenie", "opis": "DIP: Do dziś dosłać/dostarczyć fizcyzną/zdjęcie/elektroniczną kartę pacjenta (może być na Teams na w ramach specjalnego folderu 'zaliczenie DIP' - Pamiętak aby plik nawać swoim imieniem i nazwiskiem" },
+   { "data": "12.12.2026", "typ": "zaliczenie", "opis": "PM: Egzamin - KD & KG" },
+   { "data": "18.12.2026", "typ": "zaliczenie", "opis": "ZP: Egzamin" },
+   { "data": "8.01.2027",  "typ": "zaliczenie", "opis": "DIP: Egzamin - goniometr (8/9 stycznia - do ustalenia)" },
+   { "data": "9.01.2027",  "typ": "zaliczenie", "opis": "TM: Egzamin - teoria - Masaż sportowy & izometryczny" },
+   { "data": "10.01.2027", "typ": "zaliczenie", "opis": "Antatomia: Egzamin" },
+   { "data": "16.01.2027", "typ": "zaliczenie", "opis": "BHP: EGZAMIN" },
+   { "data": "17.01.2027", "typ": "zaliczenie", "opis": "Fizjoterapia: Egzamin" },
    { "data": "17.01.2027", "typ": "zaliczenie", "opis": "TM: Prezentacja z wybranego masażu sportowego przed grupą" },
-  { "data": "17.01.2027", "typ": "zaliczenie", "opis": "Fizjoterapia: Egzamin" }
+   { "data": "20.12.2026", "typ": "zaliczenie", "opis": "BHP: wejściówko Prawo pracowników (online)" }
 ]
